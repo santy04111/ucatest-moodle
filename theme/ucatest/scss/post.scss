@@ -1,0 +1,736 @@
+html, body {
+    min-height: 100%;
+}
+
+body {
+    background:
+        radial-gradient(circle at bottom left, rgba(255, 210, 90, 0.14) 0%, rgba(255, 210, 90, 0) 18%),
+        linear-gradient(180deg, #071a3d 0%, #041530 100%) !important;
+    color: #ffffff !important;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+/* Estructura general */
+#page-wrapper,
+#page,
+#page.drawers {
+    background: transparent !important;
+}
+
+#page.drawers .main-inner,
+#page-wrapper #page.drawers .main-inner {
+    max-width: 1320px;
+    margin: 1.5rem auto 2rem auto;
+    background: transparent !important;
+    padding: 0 1rem;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Quitar cajas blancas de Moodle */
+#region-main-box,
+#region-main,
+.pagelayout-standard #region-main,
+.pagelayout-admin #region-main,
+.pagelayout-incourse #region-main {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Contenido principal tipo panel */
+#region-main {
+    padding: 0 !important;
+}
+
+/* Header superior */
+.navbar {
+    background: rgba(7, 26, 61, 0.82) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+    box-shadow: none !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.primary-navigation .nav-link,
+.moremenu .nav-link,
+.secondary-navigation .nav-link {
+    color: #eaf3ff !important;
+    font-weight: 500;
+}
+
+/* Menú tipo cápsula */
+.primary-navigation .navigation .nav-link,
+.moremenu .nav-link {
+    background: rgba(255,255,255,0.06) !important;
+    border: 1px solid rgba(255,255,255,0.08) !important;
+    border-radius: 18px !important;
+    padding: 0.8rem 1.25rem !important;
+    margin-right: 0.45rem !important;
+    transition: all 0.2s ease;
+}
+
+.primary-navigation .navigation .nav-link:hover,
+.moremenu .nav-link:hover {
+    background: rgba(47, 128, 237, 0.16) !important;
+    border-color: rgba(47, 128, 237, 0.28) !important;
+    color: #ffffff !important;
+}
+
+.primary-navigation .navigation .nav-link.active,
+.moremenu .nav-link.active,
+.moremenu .nav-link[aria-current="page"] {
+    background: linear-gradient(180deg, #2f80ed 0%, #1f6fe0 100%) !important;
+    border-color: #2f80ed !important;
+    color: #ffffff !important;
+    box-shadow: 0 10px 22px rgba(47, 128, 237, 0.28) !important;
+}
+
+/* Drawer lateral */
+.drawer,
+#nav-drawer {
+    background: rgba(8, 25, 58, 0.96) !important;
+    color: #ffffff !important;
+    border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Titulos */
+h1, h2, h3, h4, h5, h6,
+.page-header-headings h1 {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em;
+}
+
+/* Breadcrumb */
+.breadcrumb,
+.breadcrumb a,
+.text-muted,
+.usertext,
+.description {
+    color: #c8d8f0 !important;
+}
+
+/* Paneles y bloques */
+.card,
+.block,
+.dashboard-card,
+.activity-item,
+.course-content,
+.list-group-item,
+.modal-content,
+.secondary-navigation {
+    background: rgba(10, 31, 68, 0.9) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(143, 194, 255, 0.12) !important;
+    border-radius: 24px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* Bloques del dashboard */
+.block {
+    padding: 0.5rem;
+}
+
+.block .card-body,
+.block .content,
+.block_myoverview .card-body {
+    background: transparent !important;
+    color: #ffffff !important;
+}
+
+.block h5,
+.block .card-title {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+/* Mi overview / cursos disponibles */
+.block_myoverview,
+.block_site_main_menu,
+.block_course_summary {
+    background: rgba(13, 39, 82, 0.94) !important;
+    border-radius: 28px !important;
+}
+
+/* Botones */
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-outline-primary {
+    border-radius: 16px !important;
+    font-weight: 600 !important;
+    padding: 0.75rem 1.2rem !important;
+}
+
+.btn-primary {
+    background: linear-gradient(180deg, #2f80ed 0%, #1f6fe0 100%) !important;
+    border-color: #2f80ed !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 18px rgba(47, 128, 237, 0.26) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(180deg, #3a8bf4 0%, #2877e4 100%) !important;
+    border-color: #3a8bf4 !important;
+    color: #ffffff !important;
+}
+
+.btn-secondary,
+.btn-outline-primary {
+    background: rgba(255,255,255,0.08) !important;
+    border: 1px solid rgba(255,255,255,0.10) !important;
+    color: #ffffff !important;
+}
+
+/* Formularios */
+.form-control,
+.form-select,
+select,
+input[type="text"],
+input[type="search"],
+input[type="password"],
+input[type="email"],
+textarea {
+    background: rgba(255,255,255,0.06) !important;
+    border: 1px solid rgba(255,255,255,0.10) !important;
+    border-radius: 16px !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+.form-control::placeholder,
+input::placeholder,
+textarea::placeholder {
+    color: #9fb0cc !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+select:focus,
+input:focus,
+textarea:focus {
+    border-color: #2f80ed !important;
+    box-shadow: 0 0 0 0.2rem rgba(47, 128, 237, 0.18) !important;
+}
+
+/* Tablas */
+.table {
+    color: #ffffff !important;
+    background: transparent !important;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table thead th {
+    color: #eaf3ff !important;
+    font-weight: 700 !important;
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+.table th,
+.table td {
+    border-color: rgba(255,255,255,0.08) !important;
+    vertical-align: middle;
+}
+
+/* Menus flotantes */
+.dropdown-menu,
+.popover-region-container,
+.bg-white {
+    background: rgba(10, 31, 68, 0.96) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255,255,255,0.08) !important;
+    border-radius: 18px !important;
+}
+
+.dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-item:hover {
+    background: rgba(47, 128, 237, 0.14) !important;
+    color: #ffffff !important;
+}
+
+/* Links */
+a {
+    color: #8fc2ff !important;
+}
+
+a:hover {
+    color: #b7d8ff !important;
+    text-decoration: none !important;
+}
+
+/* Separadores raros de moodle */
+hr,
+.border,
+.border-top,
+.border-bottom {
+    border-color: rgba(255,255,255,0.08) !important;
+}
+
+/* Página de inicio más limpia */
+.frontpage-course-list-all,
+.coursebox,
+.coursebox.panel {
+    background: rgba(10, 31, 68, 0.9) !important;
+    border: 1px solid rgba(143, 194, 255, 0.12) !important;
+    border-radius: 24px !important;
+    padding: 1rem !important;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    #page.drawers .main-inner,
+    #page-wrapper #page.drawers .main-inner {
+        max-width: 100%;
+        padding: 0 0.75rem;
+    }
+
+    .primary-navigation .navigation .nav-link,
+    .moremenu .nav-link {
+        margin-bottom: 0.5rem !important;
+    }
+}
+
+.ucatest-home {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.ucatest-hero,
+.ucatest-recommended,
+.ucatest-how {
+    background: rgba(10, 31, 68, 0.9);
+    border: 1px solid rgba(143, 194, 255, 0.12);
+    border-radius: 28px;
+    padding: 2rem;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.ucatest-hero__content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.ucatest-badge {
+    display: inline-block;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    background: rgba(47, 128, 237, 0.16);
+    border: 1px solid rgba(47, 128, 237, 0.28);
+    color: #dcecff;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.ucatest-hero h1 {
+    font-size: 2.2rem;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.ucatest-hero p {
+    color: #c8d8f0;
+    max-width: 720px;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.ucatest-hero__actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.ucatest-mini-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 22px;
+    padding: 1.5rem;
+}
+
+.ucatest-mini-card h3 {
+    margin-bottom: 1rem;
+}
+
+.ucatest-mini-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ucatest-mini-card li {
+    margin-bottom: 0.8rem;
+    color: #d7e6ff;
+}
+
+.ucatest-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.ucatest-stat-card {
+    background: rgba(10, 31, 68, 0.9);
+    border: 1px solid rgba(143, 194, 255, 0.12);
+    border-radius: 24px;
+    padding: 1.4rem;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.ucatest-stat-card__label {
+    display: block;
+    color: #c8d8f0;
+    margin-bottom: 0.6rem;
+}
+
+.ucatest-stat-card__value {
+    display: block;
+    font-size: 1.6rem;
+    color: #ffffff;
+}
+
+.ucatest-section-header {
+    margin-bottom: 1.5rem;
+}
+
+.ucatest-section-header h2 {
+    margin-bottom: 0.4rem;
+}
+
+.ucatest-section-header p {
+    color: #c8d8f0;
+    margin: 0;
+}
+
+.ucatest-recommended__card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 22px;
+    padding: 1.5rem;
+}
+
+.ucatest-recommended__info ul {
+    padding-left: 1.1rem;
+    margin-top: 1rem;
+    color: #d7e6ff;
+}
+
+.ucatest-how__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.ucatest-step-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 22px;
+    padding: 1.5rem;
+}
+
+.ucatest-step-card__number {
+    display: inline-flex;
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #2f80ed 0%, #1f6fe0 100%);
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.ucatest-step-card p {
+    color: #c8d8f0;
+    margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+    .ucatest-hero__content,
+    .ucatest-recommended__card,
+    .ucatest-how__grid,
+    .ucatest-stats {
+        grid-template-columns: 1fr;
+        display: grid;
+    }
+
+    .ucatest-recommended__card {
+        display: block;
+    }
+}
+
+
+/* Dar más protagonismo al contenido principal en la portada */
+.path-site #region-main-box,
+.path-site #region-main {
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+.path-site .activity-item,
+.path-site .modtype_label,
+.path-site .modtype_page {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+/* Ocultar título automático del recurso cuando estorbe */
+.path-site .activity-header,
+.path-site .activity-information {
+    display: none !important;
+}
+
+/* EXPLORAR QUIZZES */
+.ucatest-explore {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.ucatest-explore__header,
+.ucatest-explore__filters,
+.ucatest-explore__table-card {
+    background: rgba(10, 31, 68, 0.88);
+    border: 1px solid rgba(143, 194, 255, 0.12);
+    border-radius: 28px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.ucatest-explore__header {
+    padding: 2rem;
+}
+
+.ucatest-explore__filters {
+    padding: 1.25rem;
+}
+
+.ucatest-explore__filters-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.ucatest-explore__table-wrap {
+    width: 100%;
+}
+
+.ucatest-explore__table-card {
+    padding: 1rem 1.25rem;
+    overflow-x: auto;
+}
+
+.ucatest-explore__table {
+    margin-bottom: 0;
+    min-width: 900px;
+}
+
+.ucatest-explore__table thead th {
+    color: #eaf3ff !important;
+    font-weight: 700;
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+    white-space: nowrap;
+}
+
+.ucatest-explore__table tbody td {
+    color: #dfe9f8 !important;
+    vertical-align: middle;
+    border-color: rgba(255,255,255,0.08) !important;
+}
+
+.ucatest-explore__table tbody tr:hover {
+    background: rgba(255,255,255,0.03);
+}
+
+.ucatest-explore .btn-sm {
+    padding: 0.55rem 1rem !important;
+    border-radius: 14px !important;
+}
+
+@media (max-width: 991px) {
+    .ucatest-explore__filters-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tabla oscura para explorar quizzes */
+.ucatest-explore__table-card {
+    background: rgba(10, 31, 68, 0.88) !important;
+    border: 1px solid rgba(143, 194, 255, 0.12) !important;
+    border-radius: 28px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18) !important;
+}
+
+.ucatest-explore__table {
+    width: 100%;
+    background: transparent !important;
+    color: #ffffff !important;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.ucatest-explore__table thead,
+.ucatest-explore__table tbody,
+.ucatest-explore__table tr,
+.ucatest-explore__table th,
+.ucatest-explore__table td {
+    background: transparent !important;
+    color: #eaf3ff !important;
+}
+
+.ucatest-explore__table thead th {
+    font-weight: 700;
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+    padding: 1rem 0.8rem !important;
+}
+
+.ucatest-explore__table tbody td {
+    color: #d7e6ff !important;
+    border-bottom: 1px solid rgba(255,255,255,0.06) !important;
+    padding: 1rem 0.8rem !important;
+}
+
+.ucatest-explore__table tbody tr:hover {
+    background: rgba(255,255,255,0.03) !important;
+}
+
+.ucatest-explore__table tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+/* Evitar blancos heredados de bootstrap */
+.ucatest-explore__table.table,
+.ucatest-explore__table.table > :not(caption) > * > * {
+    background-color: transparent !important;
+}
+
+/* ===== AJUSTES LIMPIOS PARA PAGINAS DE RECURSO UCATEST ===== */
+
+/* Mantener visible la barra principal superior */
+.navbar {
+    display: flex !important;
+    background: rgba(7, 26, 61, 0.82) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+/* Ocultar solo la barra secundaria blanca */
+.secondary-navigation,
+nav.secondary-navigation,
+#page-header .secondary-navigation {
+    display: none !important;
+}
+
+/* No ocultar toda la cabecera; solo evitar duplicados del recurso */
+.activity-header,
+.activity-information {
+    display: none !important;
+}
+
+/* Mantener visible el título principal si existe */
+#page-header,
+.page-header-headings,
+.page-context-header {
+    display: block !important;
+}
+
+/* Explorar quizzes: tabla y contenedor oscuros */
+.ucatest-explore__table-card {
+    background: rgba(10, 31, 68, 0.88) !important;
+    border: 1px solid rgba(143, 194, 255, 0.12) !important;
+    border-radius: 28px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18) !important;
+}
+
+.ucatest-explore__table {
+    width: 100%;
+    background: transparent !important;
+    color: #ffffff !important;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.ucatest-explore__table.table,
+.ucatest-explore__table.table > :not(caption) > * > * {
+    background-color: transparent !important;
+}
+
+.ucatest-explore__table thead,
+.ucatest-explore__table tbody,
+.ucatest-explore__table tr,
+.ucatest-explore__table th,
+.ucatest-explore__table td {
+    background: transparent !important;
+}
+
+.ucatest-explore__table thead th {
+    color: #eaf3ff !important;
+    font-weight: 700;
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+    padding: 1rem 0.8rem !important;
+}
+
+.ucatest-explore__table tbody td {
+    color: #d7e6ff !important;
+    border-bottom: 1px solid rgba(255,255,255,0.06) !important;
+    padding: 1rem 0.8rem !important;
+}
+
+.ucatest-explore__table tbody tr:hover {
+    background: rgba(255,255,255,0.03) !important;
+}
+
+.ucatest-explore__table tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+.primary-navigation {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.primary-navigation .moremenu {
+  margin-right: 0;
+}
+
+.ucatest-top-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 20px;
+  margin-left: 0;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff !important;
+  font-weight: 600;
+  text-decoration: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.ucatest-top-link:hover,
+.ucatest-top-link:focus {
+  background: #2f80ff;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
